@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/hts_2026_revision_21.csv
